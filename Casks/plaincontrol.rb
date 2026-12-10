@@ -1,6 +1,6 @@
 cask "plaincontrol" do
-  version "0.7.2"
-  sha256 "24e45711399e8857ea0fbba048bc29f43288a1976ce9f83c8e5c9531e7d4d7db"
+  version "0.7.3"
+  sha256 "ab3da065d4740a13b1244ec0cceb28cdf2e2462a80ef80bab5d68992d665d72e"
 
   url "https://github.com/MartijnMul/plaincontrol/releases/download/v#{version}/Plaincontrol.dmg"
   name "Plaincontrol"
